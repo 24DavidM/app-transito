@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">transitoapp</string>
+    <string name="accident_report_title">Registro de Accidente de Tránsito</string>
+    <string name="accident_type">Tipo de accidente</string>
+    <string name="accident_date">Fecha del siniestro</string>
+    <string name="license_plate">Matrícula del auto involucrado</string>
+    <string name="driver_name">Nombre conductor</string>
+    <string name="driver_id">Cédula conductor</string>
+    <string name="observations">Observaciones</string>
+    <string name="photos">Fotografías</string>
+    <string name="location">Ubicación GPS</string>
+    <string name="save">Guardar</string>
+    <string name="choque">Choque</string>
+    <string name="colision">Colisión</string>
+    <string name="atropello">Atropello</string>
+</resources>
